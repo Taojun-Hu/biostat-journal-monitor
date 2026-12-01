@@ -121,6 +121,7 @@ doi,first_seen,publication_date,journal,decision,title
 10.1002/sim.70760,2026-11-01,2026-10-01,Statistics in Medicine,Included,Robust Alpha Spending for Unstable Data
 10.1002/sim.70761,2026-11-01,2026-10-01,Statistics in Medicine,Included,Randomization‐Based Covariate Adjustment for Randomized Block 2K Factorial Experiments With Missing Baselines
 10.1002/sim.70763,2026-11-01,2026-10-29,Statistics in Medicine,Included,Bivariate Copula Models With Event‐Free Cure Effect for Survival Extrapolations and Individual‐Level Correlation Analysis
+10.1002/sim.70764,2026-12-01,2026-11-01,Statistics in Medicine,Included,Biomarkers Selection and Combination Based on the Weighted Youden Index
 10.1002/sim.70765,2026-11-01,2026-10-01,Statistics in Medicine,Included,Joint Analysis for Multivariate Longitudinal and Event Time Data With a Change Point Anchored at Interval‐Censored Event Time
 10.1002/sim.70766,2026-11-01,2026-10-01,Statistics in Medicine,Included,Optimal Subsampling for the Proportional Mean Residual Life Model With Massive Survival Data
 10.1002/sim.70767,2026-11-01,2026-10-01,Statistics in Medicine,Included,Generalizing Conditional Average Treatment Effects From Nested Randomized Trials to Trial‐Eligible Individuals
@@ -145,15 +146,40 @@ doi,first_seen,publication_date,journal,decision,title
 10.1002/sim.70787,2026-11-01,2026-10-01,Statistics in Medicine,Included,Clinically Interpretable Time‐To‐Event Testing in Randomized Clinical Trials: Milestone Survival Combined With Restricted Mean Survival Time
 10.1002/sim.70788,2026-11-01,2026-10-01,Statistics in Medicine,Included,Multivariable Mendelian Randomization With Weak Instruments: A Comparison of Bayesian and Frequentist Methods
 10.1002/sim.70789,2026-11-01,2026-10-01,Statistics in Medicine,Included,Federated Time‐to‐Event Data Analysis Using Piecewise Exponential Regression in DataSHIELD
+10.1002/sim.70790,2026-12-01,2026-11-01,Statistics in Medicine,Included,Including Quantitative Benefit‐Risk Assessment in Seamless Phase 2/3 Designs With Dose Selection
 10.1002/sim.70791,2026-11-01,2026-10-29,Statistics in Medicine,Included,P4MC : A Monte Carlo Classification Method Based on Partial Variables for Postoperative Complication Prediction
 10.1002/sim.70792,2026-11-01,2026-10-22,Statistics in Medicine,Included,Marginal Analysis of Clustered Interval‐Censored Competing Risks Data With Informative Cluster Size
 10.1002/sim.70793,2026-11-01,2026-10-22,Statistics in Medicine,Included,Partially Linear Additive Reversed Mean Model for Panel Count Data With Informative Terminal Event
 10.1002/sim.70794,2026-11-01,2026-10-21,Statistics in Medicine,Included,Estimating Marginal Odds Ratios for Cluster Randomized Trials: The Cluster‐Level GLM
 10.1002/sim.70795,2026-11-01,2026-10-28,Statistics in Medicine,Included,Online Updating Mixture Cure Models for Large‐Scale Survival Data Streams
+10.1002/sim.70796,2026-12-01,2026-11-01,Statistics in Medicine,Included,A Markovian SuASR Epidemic Framework With Stochastic External Factors
 10.1002/sim.70797,2026-11-01,2026-10-26,Statistics in Medicine,Included,Calibrated Bayes Analysis of Cluster‐Randomized Trials
 10.1002/sim.70800,2026-11-01,2026-10-28,Statistics in Medicine,Included,Two‐Stage Estimation for Causal Inference Involving Semi‐Continuous Exposures
+10.1002/sim.70801,2026-12-01,2026-11-01,Statistics in Medicine,Included,Leveraging Relational Evidence: Population Size Estimation on Tree‐Structured Data With the Weighted Multiplier Method
 10.1002/sim.70802,2026-11-01,2026-10-28,Statistics in Medicine,Included,Developing an Innovative Jackknife Estimator for Quantifying Between‐Study Variance in Meta‐Analysis of Proportions
+10.1002/sim.70803,2026-12-01,2026-11-01,Statistics in Medicine,Included,"A Practical Tutorial on Interpreting Machine Learning Models in Precision Medicine Using SHAP, LIME, and Large Language Models"
+10.1002/sim.70804,2026-12-01,2026-11-01,Statistics in Medicine,Included,Assessing the Impact of Intercurrent Events on Power and Sample Size for Estimands With Time‐to‐Event Endpoints
+10.1002/sim.70805,2026-12-01,2026-11-01,Statistics in Medicine,Included,Factor‐Augmented Neural Conditional Density Estimation with Application to Drug Response Prediction
+10.1002/sim.70806,2026-12-01,2026-11-01,Statistics in Medicine,Included,Regression Adjusted Target Effects Using Auxiliary Strata Under Design‐Based Inference
 10.1002/sim.70808,2026-11-01,2026-10-30,Statistics in Medicine,Included,Scale‐Transformed Power Priors for External Data Integration in Longitudinal Studies
+10.1002/sim.70809,2026-12-01,2026-11-01,Statistics in Medicine,Included,Sample Size and Power Calculation for Continuous Outcomes in Open‐Cohort Stepped Wedge Designs With Multiple Interventions
+10.1002/sim.70810,2026-12-01,2026-11-01,Statistics in Medicine,Included,A Constrained Maximum Likelihood Method for Pleiotropy‐Robust Mendelian Randomization Using Family‐Based GWAS Summary Statistics
+10.1002/sim.70811,2026-12-01,2026-11-01,Statistics in Medicine,Included,Reproducible Life‐Expectancy Eligibility Criteria for Oncology Studies: Uncertainty Quantification for Machine Learning‐Derived Survival Screening Rules
+10.1002/sim.70812,2026-12-01,2026-11-01,Statistics in Medicine,Included,Bayesian Hierarchical Piecewise‐Exponential Cause‐Specific Hazards for Posterior Predictive Validation of Competing‐Risks Models
+10.1002/sim.70813,2026-12-01,2026-11-01,Statistics in Medicine,Included,Orthogonal Factorial Designs for Trials of Therapist‐Delivered Interventions: Randomizing Intervention‐Therapist Combinations to Patients
+10.1002/sim.70814,2026-12-01,2026-11-01,Statistics in Medicine,Included,Bayesian Spatiotemporal Model for Detecting Alterations in Resting‐State Functional Brain Networks of Heavy Smokers
+10.1002/sim.70815,2026-12-01,2026-11-01,Statistics in Medicine,Included,Prognostic Accuracy of Biomarkers for Cure Status Prediction Under Diverse Censoring Patterns
+10.1002/sim.70817,2026-12-01,2026-11-01,Statistics in Medicine,Included,Unraveling Time‐Varying Causal Effects of Multiple Exposures: Integrating Functional Data Analysis With Multivariable Mendelian Randomization
+10.1002/sim.70818,2026-12-01,2026-11-01,Statistics in Medicine,Included,Beyond Pre‐Trends: The Case for Routine Placebo Falsification in Difference‐in‐Differences Health Policy Research
+10.1002/sim.70819,2026-12-01,2026-11-01,Statistics in Medicine,Included,Selection Bias in Hybrid Randomized Controlled Trials Using External Controls: A Simulation Study
+10.1002/sim.70820,2026-12-01,2026-11-01,Statistics in Medicine,Included,SIMEX –Trans: High‐Dimensional Transfer Learning With Covariates Subject to Measurement Error
+10.1002/sim.70824,2026-12-01,2026-11-01,Statistics in Medicine,Included,GausSKAT: A Data‐Adaptive Weighted Gaussian Kernel Procedure for Rare‐Variant Association Testing Within the SKAT Framework
+10.1002/sim.70826,2026-12-01,2026-11-01,Statistics in Medicine,Included,Improving Multi‐Trait Polygenic Risk Score Prediction of Drug Response Using Fine‐Mapping and Ensemble Learning
+10.1002/sim.70828,2026-12-01,2026-11-01,Statistics in Medicine,Included,Smooth Penalized Marginal Intensity Models for Recurrent Event Data
+10.1002/sim.70829,2026-12-01,2026-11-01,Statistics in Medicine,Included,Evaluating the Prediction Performance of Ensemble Super Learners
+10.1002/sim.70830,2026-12-01,2026-11-01,Statistics in Medicine,Included,Robust Bayesian Variable Selection and Inference Under Misspecified Nonparametric Mixed Models in Longitudinal Studies
+10.1002/sim.70831,2026-12-01,2026-11-01,Statistics in Medicine,Included,A Flexible Test for Comparing Two Hazard Rate Functions With Arbitrary Differences
+10.1002/sim.70844,2026-12-01,2026-11-01,Statistics in Medicine,Included,A Bayesian Approach for Fitting Semi‐Markov Mixture Models of Cancer Latency to Individual‐Level Data
 10.1080/01621459.2026.2654225,2026-07-27,2026-07-07,Journal of the American Statistical Association,Included,Investigating Spatial Dynamics in Spatial Omics Data with StarTrail
 10.1080/01621459.2026.2663587,2026-07-27,2026-07-13,Journal of the American Statistical Association,Included,Constructing Genetic Risk Scores: Robust Bayesian Approach through Projected Summary Statistics and Flexible Shrinkage
 10.1080/01621459.2026.2675377,2026-07-27,2026-07-20,Journal of the American Statistical Association,Included,"Clinical Trial Modernization: Technological, Operational, and Regulatory Advances"
@@ -265,9 +291,24 @@ doi,first_seen,publication_date,journal,decision,title
 10.1080/01621459.2026.2749694,2026-11-01,2026-10-20,Journal of the American Statistical Association,Included,Confounder-robust causal discovery and inference in Perturb-seq using proxy and instrumental variables
 10.1080/01621459.2026.2749698,2026-11-01,2026-10-20,Journal of the American Statistical Association,Needs Review,A Generalized Tangent Approximation based Variational Inference Framework for Strongly Super-Gaussian Likelihoods
 10.1080/01621459.2026.2750273,2026-11-01,2026-10-20,Journal of the American Statistical Association,Needs Review,Variable Selection for Additive Global Fréchet Regression
+10.1080/01621459.2026.2750529,2026-12-01,2026-11-19,Journal of the American Statistical Association,Excluded,Watermarking Continuous Tabular Data Generation
+10.1080/01621459.2026.2750972,2026-12-01,2026-11-11,Journal of the American Statistical Association,Excluded,Expected Shortfall Regression via Optimization
+10.1080/01621459.2026.2751578,2026-12-01,2026-11-16,Journal of the American Statistical Association,Needs Review,Uniform-over-dimension location tests for multivariate and high-dimensional data
 10.1080/01621459.2026.2751737,2026-11-01,2026-10-27,Journal of the American Statistical Association,Included,A Tail Likelihood Ratio Method for Large-scale Causal Mediation Tests in Epigenome-Wide Studies
 10.1080/01621459.2026.2754151,2026-11-01,2026-10-27,Journal of the American Statistical Association,Included,Sensitivity Analysis for the Test-Negative Design
+10.1080/01621459.2026.2754930,2026-12-01,2026-11-04,Journal of the American Statistical Association,Needs Review,Scalable Estimation of Crossed Random Effects Models via Multi-way Discretization
 10.1080/01621459.2026.2755097,2026-11-01,2026-10-27,Journal of the American Statistical Association,Included,POLAR: A Pessimistic Model-based Policy Learning Algorithm for Dynamic Treatment Regimes
+10.1080/01621459.2026.2757634,2026-12-01,2026-11-04,Journal of the American Statistical Association,Included,ACS: An interactive framework for conformal selection
+10.1080/01621459.2026.2758421,2026-12-01,2026-11-20,Journal of the American Statistical Association,Included,Nonparametric efficient causal estimation of the intervention-specific expected number of recurrent events with continuous-time targeted maximum likelihood and highly adaptive lasso estimation
+10.1080/01621459.2026.2760593,2026-12-01,2026-11-20,Journal of the American Statistical Association,Needs Review,Online Learning of Functional Principal Component Analysis for Multidimensional Functional Data
+10.1080/01621459.2026.2760596,2026-12-01,2026-11-20,Journal of the American Statistical Association,Included,Robust Causal Inference for EHR-based Studies of Point Exposures with Missingness in Eligibility Criteria
+10.1080/01621459.2026.2761034,2026-12-01,2026-11-20,Journal of the American Statistical Association,Included,A robust regression approach to synthetic control with interference
+10.1080/01621459.2026.2762546,2026-12-01,2026-11-20,Journal of the American Statistical Association,Included,Bayesian Deep Generative Models for Multiplex Networks with Multiscale Overlapping Clusters
+10.1080/01621459.2026.2763634,2026-12-01,2026-11-20,Journal of the American Statistical Association,Included,Deep Learning for Individual Heterogeneity*
+10.1080/01621459.2026.2763643,2026-12-01,2026-11-20,Journal of the American Statistical Association,Included,Simultaneous Confidence Bands for Time-Varying Hazard Ratios with Interval-Censored Data
+10.1080/01621459.2026.2763830,2026-12-01,2026-11-20,Journal of the American Statistical Association,Included,Neyman-Pearson and equal opportunity: when economic efficiency meets societal fairness in classification
+10.1080/01621459.2026.2764375,2026-12-01,2026-11-20,Journal of the American Statistical Association,Included,Optimal individualized treatment regimes for survival data with competing risks
+10.1080/01621459.2026.2766219,2026-12-01,2026-11-24,Journal of the American Statistical Association,Included,Identifiability of Measurement-Error Variance in Error-in-Variables Regression
 10.1093/biomet/asag037,2026-07-27,2026-06-16,Biometrika,Included,Quasi-Bayes empirical Bayes: a sequential approach to the Poisson compound decision problem
 10.1093/biomet/asag038,2026-07-27,2026-06-16,Biometrika,Included,Inference on covariance structure in high-dimensional multi-view data
 10.1093/biomet/asag040,2026-07-27,2026-06-23,Biometrika,Needs Review,A new class of functional conditional autoregressive models
@@ -295,7 +336,15 @@ doi,first_seen,publication_date,journal,decision,title
 10.1093/biomet/asag064,2026-11-01,2026-10-26,Biometrika,Excluded,Test of partial effects for Fréchet regression on Bures-Wasserstein manifolds
 10.1093/biomet/asag065,2026-11-01,2026-10-21,Biometrika,Needs Review,Blockwise dynamic selection of smoothing parameters for kernel estimators of nonstationary densities of streaming data
 10.1093/biomet/asag066,2026-11-01,2026-10-22,Biometrika,Needs Review,Testing matrix factor structure via generalized likelihood ratio
+10.1093/biomet/asag068,2026-12-01,2026-10-26,Biometrika,Excluded,Uniform ergodicity and spectral gap of importance-tempered MCMC with heavy-tailed targets
 10.1093/biomet/asag069,2026-11-01,2026-10-27,Biometrika,Needs Review,Using fractional derivatives to derive marginal densities
+10.1093/biomet/asag070,2026-12-01,2026-11-03,Biometrika,Included,Optimal e-values for testing the mean of a bounded random variable against a composite alternative
+10.1093/biomet/asag071,2026-12-01,2026-11-06,Biometrika,Needs Review,Principal Decomposition with Nested Submanifolds
+10.1093/biomet/asag072,2026-12-01,2026-11-05,Biometrika,Needs Review,Strong log-concavity in probit regression
+10.1093/biomet/asag073,2026-12-01,2026-11-10,Biometrika,Included,Beyond biased coin minimization: eliminating shift in covariate-adaptive randomization for unequal allocation
+10.1093/biomet/asag074,2026-12-01,2026-11-13,Biometrika,Needs Review,Conformal changepoint localization
+10.1093/biomet/asag077,2026-12-01,2026-11-19,Biometrika,Needs Review,Multivariate Inference of Network Moments by Subsampling
+10.1093/biomet/asag078,2026-12-01,2026-11-26,Biometrika,Needs Review,An adaptive L 2-type test for high-dimensional white noise
 10.1093/biomtc/ujag118,2026-07-27,2026-07-01,Biometrics,Included,Statistical analysis of disease onset during lifespan with left truncation
 10.1093/biomtc/ujag119,2026-07-27,2026-07-01,Biometrics,Included,One-at-a-time knockoffs
 10.1093/biomtc/ujag120,2026-07-27,2026-07-01,Biometrics,Included,Interim analysis in sequential multiple assignment randomized trials for survival outcomes
@@ -356,6 +405,15 @@ doi,first_seen,publication_date,journal,decision,title
 10.1093/jrsssb/qkag133,2026-11-01,2026-10-26,Journal of the Royal Statistical Society: Series B,Needs Review,Beyond vintage rotation: bias-free sparse representation learning with oracle inference
 10.1093/jrsssb/qkag134,2026-11-01,2026-10-22,Journal of the Royal Statistical Society: Series B,Needs Review,Semiparametric learning from open-set label shift data
 10.1093/jrsssb/qkag136,2026-11-01,2026-10-27,Journal of the Royal Statistical Society: Series B,Included,Asymptotic theory of the quadratic assignment procedure for dyadic data analysis
+10.1093/jrsssb/qkag138,2026-12-01,2026-11-04,Journal of the Royal Statistical Society: Series B,Needs Review,Nonparametric modelling of continuous-time Markov chains with scalable exact and approximate gradients
+10.1093/jrsssb/qkag139,2026-12-01,2026-11-24,Journal of the Royal Statistical Society: Series B,Included,Optimized conformal selection: powerful selective inference after data-dependent score construction
+10.1093/jrsssb/qkag140,2026-12-01,2026-11-04,Journal of the Royal Statistical Society: Series B,Included,Causal inference with dyadic data in randomized experiments
+10.1093/jrsssb/qkag141,2026-12-01,2026-11-13,Journal of the Royal Statistical Society: Series B,Needs Review,Stochastic gradient descent: a nonlinear time series perspective
+10.1093/jrsssb/qkag142,2026-12-01,2026-11-20,Journal of the Royal Statistical Society: Series B,Needs Review,Network cross-validation and model selection via subsampling
+10.1093/jrsssb/qkag144,2026-12-01,2026-11-26,Journal of the Royal Statistical Society: Series B,Excluded,Functional principal component analysis for distribution-valued processes
+10.1093/jrsssb/qkag145,2026-12-01,2026-11-17,Journal of the Royal Statistical Society: Series B,Included,A decorrelation method for general regression adjustment in randomized experiments
+10.1093/jrsssb/qkag147,2026-12-01,2026-11-24,Journal of the Royal Statistical Society: Series B,Needs Review,Blessing of dimension in Bayesian inference on covariance matrices
+10.1093/jrsssb/qkag148,2026-12-01,2026-11-24,Journal of the Royal Statistical Society: Series B,Included,A response-adaptive multi-arm design for continuous endpoints based on a weighted information measure
 10.1093/jrsssc/qlag035,2026-07-27,2026-07-06,Journal of the Royal Statistical Society: Series C,Included,Bayesian hidden Markov model with time-to-event emissions for risk-prediction in cancer screening
 10.1093/jrsssc/qlag036,2026-07-27,2026-07-08,Journal of the Royal Statistical Society: Series C,Included,Joint modelling of longitudinal HRQoL data accounting for the risk of competing dropouts
 10.1093/jrsssc/qlag037,2026-07-27,2026-06-18,Journal of the Royal Statistical Society: Series C,Included,Conformal inference for cell-type annotation with graph-structured constraints
@@ -379,6 +437,11 @@ doi,first_seen,publication_date,journal,decision,title
 10.1093/jrsssc/qlag055,2026-11-01,2026-10-01,Journal of the Royal Statistical Society: Series C,Included,Pilot-study design for functional data analysis: a novel hybrid approach with application to Mediterranean fruit fly reproduction
 10.1093/jrsssc/qlag056,2026-11-01,2026-10-03,Journal of the Royal Statistical Society: Series C,Needs Review,A Bayesian regression framework for circular models with INLA
 10.1093/jrsssc/qlag057,2026-11-01,2026-10-26,Journal of the Royal Statistical Society: Series C,Needs Review,Bayesian inference of generalized linear blockNNGP model of coregionalization through INLA
+10.1093/jrsssc/qlag058,2026-12-01,2026-11-24,Journal of the Royal Statistical Society: Series C,Excluded,Optimal mixes of renewable energy by seasonal modern portfolio theory
+10.1093/jrsssc/qlag059,2026-12-01,2026-11-17,Journal of the Royal Statistical Society: Series C,Included,Small-area estimation of fertility in low- and-middle-income countries
+10.1093/jrsssc/qlag061,2026-12-01,2026-11-24,Journal of the Royal Statistical Society: Series C,Excluded,A statistical framework for analysing activity patterns from global positioning system data
+10.1093/jrsssc/qlag062,2026-12-01,2026-11-18,Journal of the Royal Statistical Society: Series C,Included,Bayesian generalized fused multi-kernel machine variable selection regression in bio-photonics to study the ordered dosage levels using brain cancer cells
+10.1093/jrsssc/qlag064,2026-12-01,2026-11-24,Journal of the Royal Statistical Society: Series C,Included,A sequential ensemble approach to epidemic modelling: combining Hawkes and susceptible-exposed-infectious-removed models using sequential Monte Carlo squared
 10.1177/09622802261454791,2026-07-27,2026-07-17,Statistical Methods in Medical Research,Included,A flexible rank-based framework for individualized treatment selection with mixed-type multivariate outcomes
 10.1177/09622802261454833,2026-09-01,2026-08-05,Statistical Methods in Medical Research,Included,Stratification in small randomised clinical trials and analysis of covariance: Some simple theory and recommendations
 10.1177/09622802261455480,2026-07-27,2026-07-03,Statistical Methods in Medical Research,Included,A joint model for a longitudinal outcome and a progressive multistate model under a mixed observation scheme
@@ -427,6 +490,8 @@ doi,first_seen,publication_date,journal,decision,title
 10.1177/09622802261489815,2026-10-01,2026-09-29,Statistical Methods in Medical Research,Included,A new bivariate cure rate model and its application to diabetic retinopathy
 10.1177/09622802261490778,2026-11-01,2026-10-01,Statistical Methods in Medical Research,Included,A Bayesian adaptive shift-mixture approach for estimating incubation period and exposure time in small outbreaks
 10.1177/09622802261491945,2026-10-01,2026-09-29,Statistical Methods in Medical Research,Included,Generalizing the two sources capture–recapture estimator for covariate information
+10.1177/09622802261491950,2026-12-01,2026-11-25,Statistical Methods in Medical Research,Included,Variance component score test for multivariate change point detection with applications to mobile health
+10.1177/09622802261495081,2026-12-01,2026-11-06,Statistical Methods in Medical Research,Included,Heterogeneous treatment effect estimation with instrumental variable methods
 10.1177/09622802261495091,2026-11-01,2026-10-09,Statistical Methods in Medical Research,Included,Mixture cure rate model with artificial neural network for interval-censored data
 10.1177/09622802261495109,2026-11-01,2026-10-09,Statistical Methods in Medical Research,Included,A Bayesian prevalence incidence cure model for estimating survival using electronic health records with incomplete baseline diagnoses
 10.1177/09622802261496428,2026-11-01,2026-10-21,Statistical Methods in Medical Research,Included,A multivariate Bayesian biomarker screening algorithm that incorporates clinical covariates
@@ -434,7 +499,24 @@ doi,first_seen,publication_date,journal,decision,title
 10.1177/09622802261497856,2026-11-01,2026-10-15,Statistical Methods in Medical Research,Included,"ROC-based methods for comparing two survival curves under non-proportional hazards with right, left, and doubly censored data"
 10.1177/09622802261498389,2026-11-01,2026-10-15,Statistical Methods in Medical Research,Included,Cluster-level analysis in three-level cluster randomised trials with multi-level covariate-dependent missingness
 10.1177/09622802261498390,2026-11-01,2026-10-15,Statistical Methods in Medical Research,Included,Treatment comparisons using a measurement during follow-up and a right-censored time-to-event outcome
+10.1177/09622802261500767,2026-12-01,2026-11-05,Statistical Methods in Medical Research,Included,Self-selection bias in evaluating the effectiveness of mammography screening: A sensitivity analysis on data from the German screening program
 10.1177/09622802261502150,2026-11-01,2026-10-28,Statistical Methods in Medical Research,Included,Can discrete-time analyses be trusted for stepped wedge trials with continuous recruitment?
+10.1177/09622802261502156,2026-12-01,2026-11-04,Statistical Methods in Medical Research,Included,Robust transfer learning for accelerated failure time model
+10.1177/09622802261503307,2026-12-01,2026-11-04,Statistical Methods in Medical Research,Included,Improving gene-based analysis of rare variants through Bayesian variable selection
+10.1177/09622802261505243,2026-12-01,2026-11-04,Statistical Methods in Medical Research,Included,Dynamic borrowing via covariate-adjusted self-adapting mixture priors in clinical trials
+10.1177/09622802261506990,2026-12-01,2026-11-10,Statistical Methods in Medical Research,Included,Efficient estimation of average causal effect with mismeasured exposures
+10.1177/09622802261506991,2026-12-01,2026-11-18,Statistical Methods in Medical Research,Included,Nonparametric cure rate estimation for multivariate failure times
+10.1177/09622802261506993,2026-12-01,2026-11-12,Statistical Methods in Medical Research,Included,Sample size estimation for pre- and post-intervention design with incomplete observations of count outcomes
+10.1177/09622802261506997,2026-12-01,2026-11-18,Statistical Methods in Medical Research,Included,Estimation of the length of receiver operating characteristic curve
+10.1177/09622802261507279,2026-12-01,2026-11-30,Statistical Methods in Medical Research,Included,Bayesian power and sample size calculations for Bayes factors in the binomial setting
+10.1177/09622802261507290,2026-12-01,2026-11-19,Statistical Methods in Medical Research,Included,Optimal strategies for covariate-matched cohort study designs
+10.1177/09622802261507295,2026-12-01,2026-11-18,Statistical Methods in Medical Research,Included,Improved inverse probability weighting estimation and its application to predictive covariates
+10.1177/09622802261507853,2026-12-01,2026-11-20,Statistical Methods in Medical Research,Included,Interpretability of estimands based on mean function regression models for recurrent and terminal events
+10.1177/09622802261508998,2026-12-01,2026-11-20,Statistical Methods in Medical Research,Included,Planning adaptive trials supporting conditional and permanent registration using the same primary endpoint
+10.1177/09622802261509024,2026-12-01,2026-11-23,Statistical Methods in Medical Research,Included,A marginal structural proportional rates model for recurrent event data
+10.1177/09622802261509363,2026-12-01,2026-11-21,Statistical Methods in Medical Research,Included,A penalized Bayesian semiparametric cumulative hazard transformation model for long-term survival in breast cancer
+10.1177/09622802261509367,2026-12-01,2026-11-20,Statistical Methods in Medical Research,Included,An efficient framework for robust sample size determination
+10.1177/09622802261510570,2026-12-01,2026-11-23,Statistical Methods in Medical Research,Included,Optimal designs for phase II adaptive platform trials with independent treatment comparisons
 10.1214/25-aos2594,2026-07-27,2026-06-18,The Annals of Statistics,Included,Learning extremal graphical structures in high dimensions
 10.1214/25-aos2612,2026-09-01,2026-08-01,The Annals of Statistics,Needs Review,A nonasymptotic distributional theory of approximate message passing for sparse and robust regression
 10.1214/26-aoas2152,2026-10-01,2026-09-01,The Annals of Applied Statistics,Included,HEDE: Heritability estimation in high dimensions by ensembling debiased estimators in genome-wide association studies
